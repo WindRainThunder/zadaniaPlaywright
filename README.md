@@ -2,7 +2,7 @@
 
 ```bash
 # 1. Wejdź do głównego katalogu projektu
-cd user-management-tests
+cd zadaniaPlaywright
 
 # 2. Zainstaluj zależności
 npm install
