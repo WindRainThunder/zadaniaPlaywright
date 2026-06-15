@@ -9,7 +9,7 @@ test("user can log in with valid credentials", async ({ page }) => {
   await loginPage.goto();
   await loginPage.login(user ?? "", password ?? "");
 
-  await expect(page.locator('[id="logout-button"]')).toBeVisible();
+  await expect(page.locator("[id='logout-button']")).toBeVisible();
 });
 
 test("user sees error for invalid credentials", async ({ page }) => {

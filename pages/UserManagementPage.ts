@@ -25,7 +25,7 @@ export class UserManagementPage {
 
   async checkCheckboxByEmail(email: string) {
     await this.page.locator("#search-input").fill(email);
-    await this.page.locator('input[type="checkbox"]').check();
+    await this.page.locator("input[type='checkbox']").check();
     await this.page.locator("#search-input").fill("");
   }
 

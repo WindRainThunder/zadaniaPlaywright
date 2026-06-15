@@ -5,7 +5,7 @@ export class UserCreatePage {
   constructor(private page: Page) {}
 
   async openAddUserForm() {
-    await this.page.locator('[id="add-user-button"]').click();
+    await this.page.locator("[id='add-user-button']").click();
   }
 
   async fillAddUserForm(user: UserData) {
