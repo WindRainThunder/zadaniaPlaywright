@@ -1,0 +1,30 @@
+{
+  "name": "Zadania playwright",
+  "version": "1.0.0",
+  "lockfileVersion": 3,
+  "requires": true,
+  "description": "Środowisko utworzone na potrzeby rekrutacji",
+  "private": true,
+  "packages": {},
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "22.12.0",
+    "typescript": "^6.0.3",
+    "dotenv": "^17.0.0"
+  },
+  "engines": {
+    "node": "22.12.0",
+    "npm": "11.10.0"
+  },
+  "scripts": {
+    "lint": "tsc --noEmit",
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:debug": "playwright test --debug",
+    "test:firefox": "playwright test --project=firefox",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report",
+    "test:ui": "playwright test --ui",
+    "test:webkit": "playwright test --project=webkit"
+  }
+}
